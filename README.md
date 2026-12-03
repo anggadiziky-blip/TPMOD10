@@ -1,7 +1,12 @@
 # Tugas Pendahuluan Modul 10 – PHP dan AJAX
 
 **Pemrograman Web – Ganjil 2026/2027**
-**Nama:** Angga Farhay Diziky
+
+| | |
+|---|---|
+| **Nama** | Angga Farhay Diziky |
+| **NIM** | 103092400060 |
+| **Kelas** | IT 07 01 |
 
 Form sapa sederhana: pengguna memasukkan nama, data dikirim ke `server.php` lewat AJAX (method POST), lalu response dari server ditampilkan di halaman **tanpa reload**.
 
